@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오목 게임</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <h1>오목 게임</h1>
+        <div class="status-bar">
+            <span id="status-text">흑돌 차례입니다</span>
+            <button id="restart-btn">게임 재시작</button>
+        </div>
+        <div id="board" class="board"></div>
+    </div>
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="winner-message"></h2>
+            <button id="modal-restart-btn">다시 하기</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
